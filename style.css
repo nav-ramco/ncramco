@@ -220,7 +220,7 @@ em { font-style: italic; }
 .person p:last-child { color: var(--ink-2); }
 @media (min-width: 860px) {
   .family-inner { grid-template-columns: 5fr 7fr; gap: 72px; align-items: center; }
-  .people { grid-template-columns: 1fr 1fr; gap: 32px; }
+  .people { grid-template-columns: 1fr; max-width: 52ch; }
 }
 
 /* Places */
