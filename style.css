@@ -191,7 +191,7 @@ em { font-style: italic; }
 
 /* Approach */
 .approach { background: var(--deep); color: var(--deep-ink); padding-bottom: clamp(64px, 10vw, 128px); }
-.approach-media img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; opacity: 0.92; }
+.approach-media img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: 50% 60%; }
 .approach-inner { padding-top: clamp(48px, 8vw, 96px); }
 .approach .label { color: #ffb39f; }
 .approach .section-head h2 em { color: #ffb39f; }
