@@ -255,3 +255,19 @@ em { font-style: italic; }
 .footer-inner { display: flex; flex-direction: column; gap: 8px; padding-block: 28px; }
 .footer-inner .wordmark { color: var(--deep-ink); }
 @media (min-width: 860px) { .footer-inner { flex-direction: row; justify-content: space-between; align-items: center; } }
+
+/* Brand logos in portfolio cards */
+.story h3.story-logo { margin-bottom: 16px; line-height: 0; }
+.story-logo img { display: block; width: auto; max-width: 100%; height: var(--logo-h, 36px); }
+.story-logo--mls { --logo-h: 30px; }
+.story-logo--res { --logo-h: 34px; }
+.story-logo--dm { --logo-h: 22px; }
+.story-logo--ea { --logo-h: 76px; }
+.story-logo--tax { --logo-h: 56px; }
+@media (min-width: 860px) {
+  .story-logo--mls { --logo-h: 44px; }
+  .story-logo--res { --logo-h: 40px; }
+  .story-logo--dm { --logo-h: 26px; }
+  .story-logo--ea { --logo-h: 92px; }
+  .story-logo--tax { --logo-h: 64px; }
+}
