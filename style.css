@@ -172,6 +172,16 @@ em { font-style: italic; }
 }
 .story h3 { font-family: var(--font-display); font-size: clamp(36px, 7vw, 48px); line-height: 1.02; margin-bottom: 12px; }
 .story-desc { color: var(--ink-2); max-width: 52ch; }
+.story h3.story-logo { margin: 4px 0 18px; line-height: 0; }
+.story-logo img { display: block; width: auto; max-width: 100%; height: 34px; object-fit: contain; object-position: left center; }
+.story-logo.logo--lockup img { height: 64px; }
+.story-logo.logo--stacked img { height: 92px; }
+@media (min-width: 860px) {
+  .story-logo img { height: 40px; }
+  .story--feature .story-logo img { height: 46px; }
+  .story-logo.logo--lockup img { height: 76px; }
+  .story-logo.logo--stacked img { height: 110px; }
+}
 .h-link {
   margin-top: 16px; font-size: 14px; font-weight: 500; text-decoration: none; color: var(--ink);
   display: inline-flex; align-items: center; gap: 6px; min-height: 44px;
