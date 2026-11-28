@@ -54,12 +54,14 @@ em { font-style: italic; }
 }
 .header-inner { display: flex; align-items: center; justify-content: space-between; height: 64px; }
 .wordmark {
-  display: inline-flex; align-items: center; gap: 10px; white-space: nowrap; text-decoration: none;
-  font-family: var(--font-display); font-weight: 700; text-transform: uppercase; line-height: 1;
+  display: inline-flex; align-items: baseline; gap: 0.32em; white-space: nowrap; text-decoration: none;
+  font-family: 'Bodoni Moda', 'Didot', 'Times New Roman', serif; font-weight: 800; text-transform: uppercase; line-height: 1;
+  font-size: 25px; letter-spacing: 0.02em; font-variation-settings: 'opsz' 8;
 }
-.wm-nc { font-size: 22px; letter-spacing: 0.04em; color: var(--accent); }
-.wm-rule { width: 1px; height: 20px; background: currentColor; opacity: 0.35; }
-.wm-name { font-size: 17px; letter-spacing: 0.24em; margin-right: -0.24em; }
+.wm-nc { color: var(--accent); }
+.wm-rule { display: none; }
+.wm-name { letter-spacing: 0.06em; }
+.wordmark.small { font-size: 24px; }
 .wordmark.small .wm-nc { color: #ffb39f; }
 .menu-btn {
   width: 44px; height: 44px; border: 0; background: transparent; cursor: pointer;
