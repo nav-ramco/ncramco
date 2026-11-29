@@ -264,10 +264,12 @@ em { font-style: italic; }
 .story-logo--dm { --logo-h: 22px; }
 .story-logo--ea { --logo-h: 76px; }
 .story-logo--tax { --logo-h: 56px; }
+.story-logo--cer { --logo-h: 36px; }
 @media (min-width: 860px) {
   .story-logo--mls { --logo-h: 44px; }
   .story-logo--res { --logo-h: 40px; }
   .story-logo--dm { --logo-h: 26px; }
   .story-logo--ea { --logo-h: 92px; }
   .story-logo--tax { --logo-h: 64px; }
+  .story-logo--cer { --logo-h: 44px; }
 }
